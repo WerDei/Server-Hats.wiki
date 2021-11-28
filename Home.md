@@ -25,10 +25,9 @@ A boolean value. When set to `true`, allows any item to be equipped to a head sl
 By default, it is set to `false`.  
 
 ## "allowedItems"
-A list of items that are allowed to be equipped in a head slot. Ignored when "allowAllItems" is set to `true`.
-Can contain any item IDs and item tags.
+A list of item IDs and item tags. Items listed here are allowed to be equipped in a head slot. Ignored when "allowAllItems" is set to `true`.
 
-By default, it includes some items that have special rendering rules in vanilla Minecraft:  
+By default, it is set to:  
 ```
 "#banners",
 "feather",
@@ -49,10 +48,7 @@ By default, it includes some items that have special rendering rules in vanilla 
 "spruce_fence_gate",
 "crimson_fence_gate",
 "warped_fence_gate",
-```
 
-And some other ones I thought looked cool\funny:
-```
 "azalea",
 "flowering_azalea",
 "scaffolding",
@@ -60,7 +56,24 @@ And some other ones I thought looked cool\funny:
 "slime_block",
 "honey_block",
 "composter",
+
 "glass",
+"white_stained_glass",
+"orange_stained_glass",
+"magenta_stained_glass",
+"light_blue_stained_glass",
+"yellow_stained_glass",
+"lime_stained_glass",
+"pink_stained_glass",
+"gray_stained_glass",
+"light_gray_stained_glass",
+"cyan_stained_glass",
+"purple_stained_glass",
+"blue_stained_glass",
+"brown_stained_glass",
+"green_stained_glass",
+"red_stained_glass",
+"black_stained_glass",
 "tinted_glass",
 ```
 
