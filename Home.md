@@ -1,6 +1,8 @@
 # Configuration
 After loading the mod once, open up the `serverhats.json` file in the `config\` folder.  
-You will be able to set a few parameters:
+You will be able to set a few parameters listed below.
+
+When you're done, you'll need to either restart the server or type a command to load the new configuration: `/hats reload`
 
 ## "shiftClickEquipping"
 A boolean value. When set to `false`, prevents an allowed item from getting equipped in a head slot when shift-clicking it.
@@ -30,16 +32,19 @@ A list of item IDs and item tags. Items listed here are allowed to be equipped i
 By default, it is set to:  
 ```
 "#banners",
+"#beds",
 "feather",
 "end_rod",
 "lightning_rod",
 "spyglass",
-
+"cod",
+"lead",
+"bone",
+"conduit",
 "amethyst_cluster",
 "large_amethyst_bud",
 "medium_amethyst_bud",
 "small_amethyst_bud",
-
 "acacia_fence_gate",
 "birch_fence_gate",
 "dark_oak_fence_gate",
@@ -56,7 +61,6 @@ By default, it is set to:
 "slime_block",
 "honey_block",
 "composter",
-
 "glass",
 "white_stained_glass",
 "orange_stained_glass",
