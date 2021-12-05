@@ -1,32 +1,42 @@
 # Configuration
+You can configure the mod using a config file or in-game with a `/hats` command
+
+## Config file
 After loading the mod once, open up the `serverhats.json` file in the `config\` folder.  
-You will be able to set a few parameters listed below.
+You will be able to change the options listed below.
 
 When you're done, you'll need to either restart the server or type a command to load the new configuration: `/hats reload`
 
-## "shiftClickEquipping"
+## Command
+You can see the value of an option using `/hats <option>`, and can change it using `/hats <option> <value>`.  
+The list of allowed items (allowedItems) can be edited using `/hats allowedItems add <item>` and `/hats allowedItems remove <item>` instead.  
+Changes made with a command take effect immediately.
+
+## Options
+
+### shiftClickEquipping
 A boolean value. When set to `false`, prevents an allowed item from getting equipped in a head slot when shift-clicking it.
 
 By default, it is set to `false`.
 
-## "dispenserEquipping"
+### dispenserEquipping
 A boolean value. When set to `true`, dispensers will equip allowed items directly to player's head.
 
 By default, it is set to `true`
 
-## "enchanting"
-A boolean value. When set to `true`, allowed items can be enchanted with "Curse of Vanishing"
+### enchanting
+A boolean value. When set to `true`, allowed items can be enchanted on an anvil with "Curse of Vanishing"
 and "Curse of Binding" enchantments (To be consistent with other wearable items like mob heads
-or carved pumpkins).
+or carved pumpkins), and also with helmet-specific enchantments like "Respiration".
 
 By default, it is set to `true`
 
-## "allowAllItems"
+### allowAllItems
 A boolean value. When set to `true`, allows any item to be equipped to a head slot.
 
 By default, it is set to `false`.  
 
-## "allowedItems"
+### allowedItems
 A list of item IDs and item tags. Items listed here are allowed to be equipped in a head slot. Ignored when "allowAllItems" is set to `true`.
 
 By default, it is set to:  
