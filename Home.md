@@ -20,7 +20,7 @@ A boolean value. When set to `false`, prevents an allowed item from getting equi
 By default, it is set to `false`.
 
 ### dispenserEquipping
-A boolean value. When set to `true`, dispensers will equip allowed items directly to player's head.
+A boolean value. When set to `true`, dispensers will equip allowed items directly to the head of a player/mob.
 
 By default, it is set to `true`
 
@@ -30,6 +30,11 @@ and "Curse of Binding" enchantments (To be consistent with other wearable items 
 or carved pumpkins), and also with helmet-specific enchantments like "Respiration".
 
 By default, it is set to `true`
+
+### mobsCanEquipHats
+A boolean value. When set to `false`, mobs that can pick up items will not equip them in a helmet slot. 
+
+By defult, it is set to `false`
 
 ### allowAllItems
 A boolean value. When set to `true`, allows any item to be equipped to a head slot.
