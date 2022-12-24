@@ -25,13 +25,12 @@ A boolean value. When set to `true`, dispensers will equip allowed items directl
 By default, it is set to `true`
 
 ### enchanting
-**Warning:** there is an issue with this setting that [causes unintentional behaviour with villager trades or when enchanting tools](https://github.com/WerDei/Server-Hats/issues/5). For now, I recommend keeping this on `false`.
 
 A boolean value. When set to `true`, allowed items can be enchanted on an anvil with "Curse of Vanishing"
 and "Curse of Binding" enchantments (To be consistent with other wearable items like mob heads
-or carved pumpkins), and also with helmet-specific enchantments like "Respiration".
+or carved pumpkins).
 
-By default, it is set to `false`
+By default, it is set to `true`
 
 ### mobsCanEquipHats
 A boolean value. When set to `false`, mobs that can pick up items will not equip them in a helmet slot. 
